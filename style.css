@@ -1,0 +1,137 @@
+:root {
+    --primary-color: #007bff;
+    --bg-color: #f4f4f9;
+    --card-bg: #ffffff;
+    --text-color: #333;
+    --text-muted: #666;
+    --profit-positive: #007acc;
+    /* Blue for profit */
+    --profit-negative: #d9534f;
+    /* Red for loss */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: var(--card-bg);
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.result-area {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.result-area h2 {
+    font-size: 22px;
+}
+
+#profit-result {
+    font-weight: bold;
+    font-size: 28px;
+}
+
+/* Dynamic Classes */
+.positive {
+    color: var(--profit-positive);
+}
+
+.negative {
+    color: var(--profit-negative);
+}
+
+/* Rate Section */
+.rate-section {
+    margin-bottom: 20px;
+    text-align: center;
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.rate-section p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.secondary-btn {
+    background-color: #6c757d;
+    font-size: 16px;
+    padding: 10px;
+    margin-top: 0;
+}
+
+.secondary-btn:hover {
+    background-color: #5a6268;
+}
